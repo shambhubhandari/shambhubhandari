@@ -30,7 +30,7 @@
 *   🏅 Recipient of the **EPSRC Industrial CASE Studentship** (with AWE) and UCL's **International Scholars Award for Doctoral Training (ISAD)**.
 *   📚 **15+ peer-reviewed research articles + 2 conference proceedings**, most as first and corresponding author.
 *   🌍 Previously **Research Associate** at Khalifa University of Science and Technology, UAE — high-throughput DFT screening of 2D materials for photocatalysis.
-*   💻 **Expertise:** Density Functional Theory (DFT), Molecular Dynamics (MD), Non-Equilibrium Green's Function (NEGF), free-energy methods, and phase diagrams.
+*   💻 **Expertise:** Density Functional Theory (DFT), Molecular Dynamics (MD), Non-Equilibrium Green's Function (NEGF), free-energy methods, AI and Machine Learning.
 *   🤖 **Focus:** Machine-learning interatomic potentials, deep learning, and AI agents for materials discovery and workflow automation.
 *   🧑‍🏫 **Teaching Assistant** across three UCL courses — Deep Earth & Planetary Modelling, AI for Earth Observation, and Global Geophysics.
 *   📝 **Peer reviewer** — 12 invited reviews across 6 international physics and materials journals.
