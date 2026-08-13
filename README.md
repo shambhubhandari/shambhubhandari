@@ -60,6 +60,7 @@
 **Generative AI & Agents:**
 <br>
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG_Pipelines-4B0082?style=flat-square)
 ![LoRA](https://img.shields.io/badge/LoRA_Fine--Tuning-9370DB?style=flat-square)
